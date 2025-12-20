@@ -59,7 +59,7 @@ end
 
 gem "anthropic", "~> 0.3.2"
 
-gem "stripe", "~> 12"
+gem "stripe", "~> 18"
 
 gem "azure-storage-blob"
 
