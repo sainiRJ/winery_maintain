@@ -1,0 +1,38 @@
+team_one_cab_profile:
+  team: team_one
+  name: "Classic Napa Cabernet"
+  description: "Bold Cabernet profile with extended aging potential"
+  target_alcohol_percentage: 14.5
+  target_ph: 3.7
+  target_total_acidity_g_per_l: 6.2
+  target_residual_sugar_g_per_l: 0.5
+  target_tannin_level: "high"
+  target_body: "full"
+  target_oak_influence: "heavy"
+  target_aging_months: 24
+
+team_one_chard_profile:
+  team: team_one
+  name: "Burgundian Chardonnay"
+  description: "Rich, barrel-fermented style"
+  target_alcohol_percentage: 13.5
+  target_ph: 3.4
+  target_total_acidity_g_per_l: 6.8
+  target_residual_sugar_g_per_l: 1.2
+  target_tannin_level: "low"
+  target_body: "full"
+  target_oak_influence: "medium"
+  target_aging_months: 12
+
+team_two_sauv_blanc_profile:
+  team: team_two
+  name: "Fresh Sauvignon Blanc"
+  description: "Crisp, aromatic style"
+  target_alcohol_percentage: 12.5
+  target_ph: 3.2
+  target_total_acidity_g_per_l: 7.2
+  target_residual_sugar_g_per_l: 2.0
+  target_tannin_level: "low"
+  target_body: "light"
+  target_oak_influence: "none"
+  target_aging_months: 6

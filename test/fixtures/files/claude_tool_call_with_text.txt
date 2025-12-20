@@ -1,0 +1,79 @@
+{"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": "I"}}
+{"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": "'ll help you create 2 generic work orders"}}
+{"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": ". For these, we'll nee"}}
+{"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": "d a title, description, an"}}
+{"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": "d target date (which must be in the future)"}}
+{"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": " for each work order.\n\nSince"}}
+{"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": " you haven't provided specific details,"}}
+{"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": " I'll create them with some"}}
+{"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": " generic information:"}}
+{"type": "content_block_stop", "index": 0}
+{"type": "content_block_start", "index": 1, "content_block": {"type": "tool_use", "id": "toolu_01AEcUkmTHDNZ2m7EtyaMA2H", "name": "create_measurement_work_order", "input": {}}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": ""}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "{\""}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "tit"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "le\""}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": ": \"pH and A"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "lcohol"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": " Measure"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "men"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "t -"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": " Batch 5\""}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": ", \"desc"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "ription\": \""}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "Take pH a"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "nd "}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "alcohol pe"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "rcentage m"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "easure"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "ments"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": " for wi"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "ne bat"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "ch 5.\""}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": ", \"target_da"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "te\""}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": ": \"2025-03-0"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "3\""}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": ", \"wine_ba"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "tch_id\":"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": " 5"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": ", \"requi"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "red_meas"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "ureme"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "nt"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "s\": [\"ph\""}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": ",\"alcohol_p"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "er"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "centage"}}
+{"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": "\"]}"}}
+{"type": "content_block_stop", "index": 1}
+{"type": "content_block_start", "index": 2, "content_block": {"type": "tool_use", "id": "toolu_01GkZMuCBYwVjjuwZvf62Cer", "name": "create_generic_work_order", "input": {}}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": ""}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "{\"t"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "itle\": \"Eq"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "uipment Insp"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "ection\""}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": ", \""}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "des"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "cription\": \""}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "Co"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "nduct gener"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "al inspect"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "ion "}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "of w"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "iner"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "y equipment"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": " and do"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "cum"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "ent any iss"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "ues requir"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "ing atten"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "tion.\""}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": ", \"t"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "ar"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "get_date\": "}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "\"2024-02-"}}
+{"type": "content_block_delta", "index": 2, "delta": {"type": "input_json_delta", "partial_json": "20\"}"}}
+{"type": "content_block_stop", "index": 2}
+{"type": "message_delta", "delta": {"stop_reason": "tool_use", "stop_sequence": null}, "usage": {"output_tokens": 266}}
+{"type": "message_stop"}

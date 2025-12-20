@@ -1,0 +1,68 @@
+service: cuvaide-api
+image: cuvaide/cuvaide-api
+
+servers:
+  web:
+    - api.cuvaide.com
+  # workers:
+  #   hosts:
+  #     - jobs.cuvaide.com
+  #   cmd: bin/jobs
+  #   proxy: false
+
+proxy:
+  ssl: true
+  host: api.cuvaide.com
+
+registry:
+  server: ghcr.io
+  username: cuvaide
+  password:
+    - KAMAL_REGISTRY_PASSWORD
+
+env:
+  # sourced from /.kamal/secrets
+  secret:
+    - RAILS_MASTER_KEY
+    - POSTGRES_PASSWORD
+    - AUTH_GITHUB_CLIENT_ID
+    - AUTH_GITHUB_CLIENT_SECRET
+    - AUTH_GOOGLE_CLIENT_ID
+    - AUTH_GOOGLE_CLIENT_SECRET
+    - AUTH_GOOGLE_REDIRECT_URI
+    - ANTHROPIC_API_KEY
+
+  clear:
+    SOLID_QUEUE_IN_PUMA: true
+    RAILS_ENV: production
+    DB_HOST: cuvaide-api-postgres
+    POSTGRES_USER: api
+    POSTGRES_DB: api_production
+
+aliases:
+  console: app exec --interactive --reuse "bin/rails console"
+  shell: app exec --interactive --reuse "bash"
+  logs: app logs -f
+  dbc: app exec --interactive --reuse "bin/rails dbconsole"
+
+volumes:
+  - "api_storage:/rails/storage"
+
+builder:
+  arch: amd64
+
+accessories:
+  postgres:
+    image: postgres:15
+    host: 5.161.76.1 # Hetzner VPS public IP
+    port: "127.0.0.1:5432:5432"
+    env:
+      clear:
+        POSTGRES_USER: api
+        POSTGRES_DB: api_production
+      secret:
+        - POSTGRES_PASSWORD
+    directories:
+      - data:/var/lib/postgresql/data
+    files:
+      - db/production_setup.sql:/docker-entrypoint-initdb.d/setup.sql

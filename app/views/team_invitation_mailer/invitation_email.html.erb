@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>You're invited to join <%= @team.name %></title>
+    <style>
+      body {
+        background: #f4f6f8;
+        font-family: 'Segoe UI', Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        color: #222;
+      }
+      .container {
+        max-width: 480px;
+        margin: 40px auto;
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+        padding: 32px 24px 24px 24px;
+      }
+      .header {
+        text-align: center;
+        padding-bottom: 16px;
+        border-bottom: 1px solid #eee;
+      }
+      .header h2 {
+        margin: 0;
+        font-size: 1.6em;
+        color: #222;
+        font-weight: 700;
+      }
+      .content {
+        margin-top: 24px;
+        font-size: 1.08em;
+      }
+      .role {
+        font-weight: 600;
+        color: #007bff;
+      }
+      .button-wrap {
+        text-align: center;
+        margin: 32px 0 24px 0;
+      }
+      .button {
+        background: #007bff;
+        color: #fff !important;
+        padding: 14px 36px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-size: 1.1em;
+        font-weight: 600;
+        display: inline-block;
+        box-shadow: 0 2px 6px rgba(0,123,255,0.08);
+        transition: background 0.2s;
+      }
+      .button:hover {
+        background: #0056b3;
+      }
+      .footer {
+        margin-top: 32px;
+        font-size: 0.98em;
+        color: #888;
+        text-align: center;
+        border-top: 1px solid #eee;
+        padding-top: 18px;
+      }
+      @media (max-width: 600px) {
+        .container { padding: 16px 4vw 18px 4vw; }
+        .button { width: 100%; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h2>You're invited to join <%= @team.name %>!</h2>
+      </div>
+      <div class="content">
+        <p>Hello,</p>
+        <p>
+          <strong><%= @invitation.name %></strong> has invited you to join the team <strong><%= @team.name %></strong> on CuvAide, a winemaking management platform.
+        </p>
+        <p>Your role will be: <span class="role"><%= @invitation.role.titleize %></span></p>
+        <div class="button-wrap">
+          <a href="<%= @join_url %>" class="button">Join Team</a>
+        </div>
+        <p>
+          Click the button above to sign in with your Google account and join the team.<br>
+          If you have any questions, please contact your team administrator.
+        </p>
+      </div>
+      <div class="footer">
+        This invitation will expire in 7 days.<br>
+        <span style="color:#007bff;font-weight:600;">CuvAide</span> &mdash; Winemaking Management Platform
+      </div>
+    </div>
+  </body>
+</html> 

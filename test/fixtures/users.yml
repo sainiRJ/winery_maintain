@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+team_one_admin:
+  email: admin@example.com
+  name: Admin User
+
+team_one_member:
+  email: member@example.com
+  name: Member User
+
+team_one_owner:
+  email: owner@example.com
+  name: Owner User
+
+team_one_viewer:
+  email: viewer@example.com
+  name: Viewer User
+
+team_two_owner:
+  email: two@cuvaide.com
+  name: User Two

@@ -1,0 +1,177 @@
+# Run dev server with `bin/dev` or update `@baseUrl` to running server.
+
+### Variables
+
+@baseUrl = http://127.0.0.1:3001
+# Auth provider to use for signin/signup. Supported values: google, github
+@authProvider = github
+# A verification code for the auth provider, obtained through the OAuth flow.
+# TODO: instructions on how to obtain this.
+@verificationCode = replaceme
+
+### Signin/Signup
+
+# Create a new session for the user by authenticating against an auth provider.
+# This'll create a new user if a user account for the email obtained from the
+# auth provider doesn't exist yet.
+#
+# Always start here to set the bearer token for the other requests below.
+
+# @name authentication
+POST {{baseUrl}}/auth/{{authProvider}} HTTP/1.1
+Content-Type: application/json
+
+{
+  "code": "{{verificationCode}}"
+}
+
+###
+
+# Grab token from createSession response body to use in subsequent requests.
+@bearerToken = {{authentication.response.body.jwt}}
+
+### Teams
+
+# Get all teams for the current user.
+GET {{baseUrl}}/teams HTTP/1.1
+Authorization: Bearer {{bearerToken}}
+
+###
+
+# Create a new team
+# @name createTeam
+POST {{baseUrl}}/teams HTTP/1.1
+Authorization: Bearer {{bearerToken}}
+Content-Type: application/json
+
+{
+  "team": {
+    "name": "My Winery"
+  }
+}
+
+###
+
+# Get a specific team by ID
+# Replace :id with the team ID from createTeam response
+GET {{baseUrl}}/teams/:id HTTP/1.1
+Authorization: Bearer {{bearerToken}}
+
+###
+
+# Update a team
+PATCH {{baseUrl}}/teams/:id HTTP/1.1
+Authorization: Bearer {{bearerToken}}
+Content-Type: application/json
+
+{
+  "team": {
+    "name": "Updated Winery Name"
+  }
+}
+
+###
+
+# Delete a team
+DELETE {{baseUrl}}/teams/:id HTTP/1.1
+Authorization: Bearer {{bearerToken}}
+
+### Team Memberships
+
+# Add a member to a team
+# Replace :team_id with the actual team ID
+POST {{baseUrl}}/teams/:team_id/memberships HTTP/1.1
+Authorization: Bearer {{bearerToken}}
+Content-Type: application/json
+
+{
+  "membership": {
+    "user_id": 123,
+    "role": "member"
+  }
+}
+
+###
+
+# Update a member's role
+# Replace :team_id and :id with actual values
+PATCH {{baseUrl}}/teams/:team_id/memberships/:id HTTP/1.1
+Authorization: Bearer {{bearerToken}}
+Content-Type: application/json
+
+{
+  "membership": {
+    "role": "admin"
+  }
+}
+
+###
+
+# Remove a member from a team
+# Replace :team_id and :id with actual values
+DELETE {{baseUrl}}/teams/:team_id/memberships/:id HTTP/1.1
+Authorization: Bearer {{bearerToken}}
+
+### Chat history
+
+# Get all chats for the current user.
+GET {{baseUrl}}/chats HTTP/1.1
+Authorization: Bearer {{bearerToken}}
+
+###
+
+# Get a specific chat by ID.
+# Replace :id with the chat ID from the index response
+GET {{baseUrl}}/chats/:id HTTP/1.1
+Authorization: Bearer {{bearerToken}}
+
+### List vineyard blocks for a team
+GET {{baseUrl}}/teams/:team_id/vineyard_blocks
+Authorization: Bearer {{bearerToken}}
+Accept: application/json
+
+### Create a vineyard block
+POST {{baseUrl}}/teams/:team_id/vineyard_blocks
+Authorization: Bearer {{bearerToken}}
+Content-Type: application/json
+Accept: application/json
+
+{
+  "vineyard_block": {
+    "name": "New Block",
+    "variety": "Cabernet Sauvignon",
+    "grower": "John Smith",
+    "vine_spacing": "6x8",
+    "trellis_system": "VSP",
+    "sub_ava": "Rutherford",
+    "micro_ava": "Rutherford Bench",
+    "soil_type": "Sandy Loam",
+    "average_vigor": "Medium",
+    "additional_notes": "Premium vineyard block with western exposure"
+  }
+}
+
+### Show a specific vineyard block
+GET {{baseUrl}}/teams/:team_id/vineyard_blocks/:id
+Authorization: Bearer {{bearerToken}}
+Accept: application/json
+
+### Update a vineyard block
+PATCH {{baseUrl}}/teams/:team_id/vineyard_blocks/:id
+Authorization: Bearer {{bearerToken}}
+Content-Type: application/json
+Accept: application/json
+
+{
+  "vineyard_block": {
+    "variety": "Merlot",
+    "grower": "Jane Doe",
+    "vine_spacing": "6x4",
+    "additional_notes": "Updated block information"
+  }
+}
+
+### Delete a vineyard block
+DELETE {{baseUrl}}/teams/:team_id/vineyard_blocks/:id
+Authorization: Bearer {{bearerToken}}
+Accept: application/json

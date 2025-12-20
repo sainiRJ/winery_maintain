@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  work_order: one
+  additive_type: MyString
+  additive_unit: MyString
+  additive_amount: 1.5
+  status: MyString
+
+two:
+  work_order: two
+  additive_type: MyString
+  additive_unit: MyString
+  additive_amount: 1.5
+  status: MyString

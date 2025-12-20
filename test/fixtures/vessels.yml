@@ -1,0 +1,42 @@
+team_one_tank:
+  team: team_one
+  name: "Tank A-1"
+  vessel_type: "fermentation_tank"
+  capacity_liters: 2000.0
+  location: "Tank Room"
+  additional_notes: "Temperature controlled steel tank"
+  can_ferment: true
+  can_age: false
+  can_blend: false
+  can_store: true
+  properties:
+    tank_type: "Stainless Steel"
+
+team_one_french_barrel:
+  team: team_one
+  name: "French Oak 2024-1"
+  vessel_type: "oak_barrel"
+  capacity_liters: 225.0
+  location: "Barrel Room A"
+  additional_notes: "New barrel, first use"
+  can_ferment: false
+  can_age: true
+  can_blend: false
+  can_store: false
+  properties:
+    oak_type: "French"
+    cooper: "Seguin Moreau"
+
+team_two_tank:
+  team: team_two
+  name: "Tank B-1"
+  vessel_type: "fermentation_tank"
+  capacity_liters: 2000.0
+  location: "Tank Room"
+  additional_notes: "Temperature controlled steel tank"
+  can_ferment: true
+  can_age: false
+  can_blend: false
+  can_store: true
+  properties:
+    tank_type: "Stainless Steel"

@@ -1,0 +1,16 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one-github:
+  user: team_one_owner
+  provider: github
+  uid: "one-github"
+
+one-google:
+  user: team_one_owner
+  provider: google
+  uid: "one-google"
+
+two-github:
+  user: team_two_owner
+  provider: github
+  uid: "two-github"

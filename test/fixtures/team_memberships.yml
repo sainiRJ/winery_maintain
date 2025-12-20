@@ -1,0 +1,26 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one_admin_membership:
+  team: team_one
+  user: team_one_admin
+  role: admin
+
+one_member_membership:
+  team: team_one
+  user: team_one_member
+  role: member
+
+one_owner_membership:
+  team: team_one
+  user: team_one_owner
+  role: owner
+
+one_viewer_membership:
+  team: team_one
+  user: team_one_viewer
+  role: viewer
+
+two_owner_membership:
+  team: team_two
+  user: team_two_owner
+  role: owner

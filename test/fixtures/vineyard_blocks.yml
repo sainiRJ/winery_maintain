@@ -1,0 +1,38 @@
+team_one_block_a:
+  team: team_one
+  name: "Block A"
+  variety: "Cabernet Sauvignon"
+  grower: "John Smith"
+  vine_spacing: "6x8"
+  trellis_system: "VSP"
+  sub_ava: "Rutherford"
+  micro_ava: "Rutherford Bench"
+  soil_type: "Sandy Loam"
+  average_vigor: "Medium"
+  additional_notes: "Premium vineyard block with western exposure"
+
+team_one_block_b:
+  team: team_one
+  name: "Block B"
+  variety: "Merlot"
+  grower: "Jane Doe"
+  vine_spacing: "6x4"
+  trellis_system: "Modified VSP"
+  sub_ava: "Oakville"
+  micro_ava: "Oakville East"
+  soil_type: "Clay Loam"
+  average_vigor: "High"
+  additional_notes: "Excellent drainage, morning sun exposure"
+
+team_two_block_c:
+  team: team_two
+  name: "Block C"
+  variety: "Chardonnay"
+  grower: "Smith Family Vineyards"
+  vine_spacing: "7x5"
+  trellis_system: "Scott Henry"
+  sub_ava: "Carneros"
+  micro_ava: "Carneros Hills"
+  soil_type: "Volcanic"
+  average_vigor: "Low"
+  additional_notes: "Cool climate site perfect for white varieties"

@@ -1,0 +1,17 @@
+user_one_chat:
+  user: team_one_owner
+  team: team_one
+  system_prompt: You are a helpful winemaking assistant.
+  title: First Chat About Wine
+
+user_one_empty_chat:
+  user: team_one_owner
+  team: team_one
+  system_prompt: You are a helpful winemaking assistant.
+  title: Empty Chat
+
+user_two_chat:
+  user: team_two_owner
+  team: team_two
+  system_prompt: You are a helpful winemaking assistant.
+  title: Other User's Chat

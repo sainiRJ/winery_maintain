@@ -1,0 +1,24 @@
+one_chat1_message1:
+  chat: user_one_chat
+  type: ChatMessages::UserMessage
+  content: How do I make red wine?
+
+one_chat1_message2:
+  chat: user_one_chat
+  type: ChatMessages::AssistantMessage
+  content: To make red wine, you'll need to start with red grapes...
+
+one_chat1_message3:
+  chat: user_one_chat
+  type: ChatMessages::UserMessage
+  content: What temperature should I maintain?
+
+one_chat1_message4:
+  chat: user_one_chat
+  type: ChatMessages::AssistantMessage
+  content: For red wine fermentation, you should maintain...
+
+two_chat1_message1:
+  chat: user_two_chat
+  type: ChatMessages::UserMessage
+  content: Can you help me with my wine?

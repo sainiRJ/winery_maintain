@@ -1,0 +1,13 @@
+# Ignore everything
+*
+# Add rb files in app and test folders
+!app/**/*.rb
+!test/**/*.rb
+# Add current schema
+!db/schema.rb
+# Add fixtures
+!test/fixtures/**/*.yml
+# Add views
+!app/views/**/*.json.jbuilder
+# Add docs
+!docs/**/*.md
