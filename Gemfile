@@ -74,4 +74,4 @@ gem "docx", "~> 0.8.0"
 gem "roo", "~> 2.10"
 
 # OpenAI API for Whisper speech-to-text
-gem "ruby-openai", "~> 7.0"
+gem "ruby-openai", "~> 8.3"
