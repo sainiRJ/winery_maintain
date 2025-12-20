@@ -70,7 +70,7 @@ gem "whenever", require: false
 gem "csv"
 
 gem "pdf-reader", "~> 2.11"
-gem "docx", "~> 0.8.0"
+gem "docx", "~> 0.10.0"
 gem "roo", "~> 2.10"
 
 # OpenAI API for Whisper speech-to-text
