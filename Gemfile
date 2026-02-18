@@ -57,7 +57,7 @@ group :development, :test do
   gem "webmock", "~> 3.25"
 end
 
-gem "anthropic", "~> 0.3.2"
+gem "anthropic", "~> 1.21.0"
 
 gem "stripe", "~> 12"
 
